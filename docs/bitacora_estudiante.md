@@ -2,13 +2,13 @@
 
 ## Datos generales
 
-Nombre del estudiante o equipo:
+Nombre del estudiante o equipo: yesica-mallerly-doralba
 
-Fecha:
+Fecha:07/05/2026
 
-Curso / grupo:
+Curso / grupo: programacion software
 
-Nombre del proyecto:
+Nombre del proyecto: artefacto semana 8
 
 ---
 
@@ -17,7 +17,7 @@ Nombre del proyecto:
 Escribe con tus palabras que problema busca resolver el programa.
 
 Respuesta:
-
+mas que problemas me realizaria mejor de que sea mas util y completo
 
 ---
 
@@ -25,12 +25,12 @@ Respuesta:
 
 Marca con una X los archivos que abriste:
 
-- [ ] README.md
-- [ ] src/produccion_rural.py
-- [ ] docs/guia_paso_a_paso.md
-- [ ] docs/explicacion_del_codigo.md
-- [ ] pruebas/casos_de_prueba.md
-- [ ] docs/glosario_comandos_menus.md
+- [x] README.md
+- [x] src/produccion_rural.py
+- [x] docs/guia_paso_a_paso.md
+- [x] docs/explicacion_del_codigo.md
+- [x] pruebas/casos_de_prueba.md
+- [x] docs/glosario_comandos_menus.md
 
 ---
 
@@ -41,7 +41,7 @@ Escribe los comandos o atajos que usaste durante la practica.
 Ejemplo: `Ctrl + S`, `python src/produccion_rural.py`, `Ctrl + F`.
 
 Respuesta:
-
+Ctrl+p   Ctrlt+Tab  Ctrl+G  F12  Alt+F12
 
 ---
 
@@ -49,11 +49,11 @@ Respuesta:
 
 Describe los pasos que seguiste para abrir y ejecutar el programa.
 
-1.
-2.
-3.
-4.
-5.
+1.Seleccione **Archivo > Abrir carpeta**.
+2.Busque la carpeta `artefacto_semana_8_vscode`.
+3. Lo Abri.
+4.Revise el panel izquierdo llamado **Explorador**.
+5.Abri el archivo `src/produccion_rural.py`.
 
 ---
 
@@ -89,11 +89,11 @@ Alertas mostradas:
 
 El resultado fue correcto?
 
-- [ ] Si
+- [x] Si
 - [ ] No
 
 Explica por que:
-
+es correcto por lo que realizo el sitema concuerda con lo que realice manualmete 
 
 ---
 
@@ -137,3 +137,4 @@ Que aprendiste sobre la logica, la ejecucion de programas y el uso del entorno d
 
 Respuesta:
 
+Lo que mas me gusto fue la manera en que el sistema calcula automaticamente la produccion diaria de cada producto, sumando los datos ingresados y calculando promedios sin necesidad de hacerlo manualmente. Tambien aprendi que el programa se puede adaptar facilmente agregando nuevos productos segun lo que se maneje en la finca, lo cual lo hace muy practico y flexible. No presente ninguna dificultad durante la ejecucion ya que segui el paso a paso indicado en la guia. Entendi como funciona cada carpeta del proyecto: src guarda el codigo, docs guarda los documentos, pruebas guarda los casos de prueba y evidencias guarda las capturas. El entorno de Visual Studio Code facilita todo el proceso porque permite ver los archivos, escribir codigo y ejecutar el programa desde un mismo lugar.

@@ -118,3 +118,5 @@ Los estudiantes pueden mejorar el proyecto agregando:
 | Coherencia contextual | El programa responde a un problema rural realista. |
 | Documentacion | El README, la guia y la bitacora explican el proceso. |
 | Mejora del estudiante | El estudiante propone o implementa una mejora. |
+
+implemente la mejora de que tenga mas productos para calcular el promedio lo realice directamente en el archivo de produccion_rural.py se actualizo el texto para mencionar los nuevos productos se agrego tres variables nuevas,dentro del for se sgregaron tres preguntas nuevas y tambien se actualizo el mensaje de bienvenida para mencinar los 5 productos 

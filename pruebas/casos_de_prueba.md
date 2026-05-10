@@ -30,7 +30,7 @@ Escribe aqui el resultado que mostro el programa:
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [x] Si
 - [ ] No
 
 ---
@@ -60,7 +60,7 @@ Cantidad de dias: 2
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [x] Si
 - [ ] No
 
 ---
@@ -86,7 +86,7 @@ El programa debe mostrar un mensaje de error y pedir el dato nuevamente.
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [x] Si
 - [ ] No
 
 ---
@@ -110,7 +110,7 @@ El programa debe mostrar un mensaje de error y pedir nuevamente el dato.
 
 ### La prueba fue correcta?
 
-- [ ] Si
+- [x] Si
 - [ ] No
 
 ---
@@ -118,5 +118,5 @@ El programa debe mostrar un mensaje de error y pedir nuevamente el dato.
 ## Conclusiones de las pruebas
 
 Escribe que aprendiste al probar el programa:
-
+este programa esta diseñado para que las respuestas sean correctas y seguras siempre que se ingresen los datos correctos lo que indica que es seguro para quien lo quiera utilizar 
 
